@@ -1,0 +1,8 @@
+The Last Light: third-party material
+- Paintings: two images generated with Krea 3 and one (the bridge) with GPT Image 2.5, through ElevenLabs (elevenlabs.io), free plan: check the plan's terms before any commercial use. Upscaled with Real-ESRGAN realesr-general-x4v3 (Xintao Wang et al., BSD-3-Clause).
+- Font: IM FELL English, Igino Marini (SIL OFL 1.1, licence in fonts/).
+- Music samples (CC0): VS Chamber Orchestra Community Edition and Versilian Community Sample Library, Versilian Studios. Score written for this film.
+- Fire: "Fire Crackling 02.mp3" by kingsrow, freesound.org/people/kingsrow/sounds/182368 (CC0).
+- Wind: "winter wind 01a.aiff" by klangfabrik, freesound.org/people/klangfabrik/sounds/117504 (CC0).
+  Both recordings taken as 5 s excerpts from the ESC-50 collection (Karol J. Piczak).
+Movement, light, snow, mist, flames and editing were made in code for this film.
